@@ -1,0 +1,4 @@
+# Saved browser sessions hold logins: never upload them.
+user_data/
+venv/
+__pycache__/
